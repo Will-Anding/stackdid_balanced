@@ -1,0 +1,4 @@
+v 3
+d This directory provides the stack_balanced package.
+
+p stack_balanced Stacked difference-in-differences estimation with optional balanced-panel restriction

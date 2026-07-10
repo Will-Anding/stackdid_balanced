@@ -1,0 +1,25 @@
+v 3
+d 'STACK_BALANCED': module to perform stacked difference-in-differences estimation with optional balanced-panel restriction
+d
+d  stack_balanced implements stacked difference-in-differences estimation
+d  for staggered treatment-adoption designs. It builds a cohort-stacked
+d  dataset and estimates via reghdfe or ppmlhdfe, absorbing cohort (and
+d  optional user-specified) fixed effects. The balanced option additionally
+d  requires that every unit -- treatment or control -- retained in a
+d  cohort's stack be observed at least once before, and at least once
+d  at or after, that cohort's event period.
+d
+d KW: difference-in-differences
+d KW: stacked regression
+d KW: staggered treatment
+d KW: panel data
+d
+d Requires: Stata version 15 and reghdfe (or ppmlhdfe for the poisson option)
+d
+d Distribution-Date: 20260710
+d
+d Author: [Your Name]
+d Support: email [your_email@example.com]
+d
+f stack_balanced.ado
+f stack_balanced.sthlp
